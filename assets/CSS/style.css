@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 35px;
+    background: linear-gradient(0deg,rgba(22, 198, 201, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
+
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.logo-icon{
+
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(0deg,rgba(22, 198, 201, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    padding: 5px;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.logo span{
+    color: white;
+    font-weight: 600;
+    font-family: 1.5rem;
+}
+
+nav a{
+    text-decoration: none;
+    color: #555;
+    margin: 0 18px;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.3s;
+    color: white;
+   justify-content: center;
+
+}
+
+nav a:hover{
+    color: #16c6c9;
+    transform: scale(1.1);
+
+}
+
+.buttons{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+
+}
+
+.signin{
+    text-decoration: none;
+    background: #FDBB2D;
+    padding: 10px 15px;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    outline: none;
+    
+}
+.signin:hover{
+    background-color: #16c6c9;
+}
+
+.btn.primary{
+    text-decoration: none;
+    background: #16c6c9;
+    padding: 10px 15px;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    outline: none;
+}
+
+.btn.primary:hover{
+    background-color: #FDBB2D;
+
+}
+
+.background-video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.background-video-container video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    filter: blur(6px);
+}
+
+.illustration {
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    width: 900px;
+    opacity: 0.6;
+    
+}
+
+
+
+.content{
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: left;
+    top: 30%;
+    transform: translateY(-50px);
+    padding: 0 20px;
+}
+
+.content h1{
+    font-size:3rem;
+    padding-bottom: 15px;
+    letter-spacing: 2px;
+    font-weight: 700;
+   
+
+}
+
+.content p{
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    font-weight: 500;
+    color: white;
+   
+
+}
+.search-bar{
+margin: 0 10px;
+}
+
+.search-bar input{
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    border: 2px solid burlywood;
+    outline: none;
+    margin-right: 10px;
+    
+}
+
+.search-bar input:focus{
+    border: 3px solid #FDBB2D;
+}
+
+.register-btn{
+    padding: 12px 15px;
+    border-radius: 9px;
+    outline: none;
+    color: white;
+    background: #FDBB2D;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.register-btn:hover{
+    background: #16c6c9;
+}
